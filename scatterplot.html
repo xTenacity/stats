@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Scatterplot</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        .chart-container {
+            background-color: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        canvas {
+            width: 1080px !important;
+            height: 1080px !important;
+        }
+        .controls {
+            background-color: white;
+            border-radius: 8px;
+            padding: 15px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        label {
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        select {
+            padding: 5px;
+            margin-right: 20px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+        button {
+            padding: 8px 16px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        button:hover:not(:disabled) {
+            background-color: #45a049;
+        }
+        button:disabled {
+            background-color: #cccccc;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+<body>
+    <h1>Sports & AP Data Scatterplot</h1>
+    
+    <div class="controls">
+        <label for="xAxis">X-Axis:</label>
+        <select id="xAxis">
+            <option value="NUM SPORTS">Number of Sports</option>
+            <option value="#AP TAKEN">#AP Taken</option>
+            <option value="#AP JR YEAR">#AP Junior Year</option>
+        </select>
+        
+        <label for="yAxis">Y-Axis:</label>
+        <select id="yAxis">
+            <option value="#AP TAKEN">#AP Taken</option>
+            <option value="#AP JR YEAR" selected>#AP Junior Year</option>
+            <option value="NUM SPORTS">Number of Sports</option>
+        </select>
+        <br><br>
+        <label for="xStep">X-Axis Step:</label>
+        <select id="xStep">
+            <option value="0.5">0.5</option>
+            <option value="1" selected>1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="5">5</option>
+        </select>
+        
+        <label for="yStep">Y-Axis Step:</label>
+        <select id="yStep">
+            <option value="0.5">0.5</option>
+            <option value="1" selected>1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="5">5</option>
+        </select>
+        <br><br>
+        <label for="pulseDuration">Pulse Duration (seconds):</label>
+        <input type="number" id="pulseDuration" min="1" max="60" value="10" style="width: 60px; padding: 5px; border-radius: 4px; border: 1px solid #ccc;">
+        <br><br>
+        <label>
+            <input type="checkbox" id="showRegression"> Show Regression Line
+        </label>
+        <label style="margin-left: 20px;">
+            <input type="checkbox" id="showResiduals"> Show Residual Plot
+        </label>
+        
+        <button id="exportBtn">Export as PNG</button>
+        <button id="exportVideoBtn">Export as Video</button>
+    </div>
+
+    <div class="chart-container">
+        <canvas id="scatterChart"></canvas>
+    </div>
+
+    <script src="js/scatterplot.js"></script>
+</body>
+</html>

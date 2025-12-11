@@ -1,0 +1,83 @@
+PLAYS SPORT?,SPORT,NUM SPORTS,SCHOOL/CLUB SPORT,#AP TAKEN,#AP JR YEAR
+Yes,basketball,1,School,1,4
+Yes,badminton,1,School,1,3.5
+Yes,cross country,1,School,1,3
+Yes,track,1,School,2,4
+Yes,"basketball, badminton",2,None,1,2
+Yes,cheer,1,School,0,1
+Yes,"soccer, track, flag football",4,Both,1,1.5
+Yes,basketball,1,School,1,3
+Yes,soccer,1,School,1,2.5
+Yes,soccer,1,School,1,6
+Yes,basketball,1,School,2,4
+Yes,"swim, tennis",3,Both,1,2.5
+Yes,dance,2,Both,1,0
+Yes,volleyball,1,School,1,3.5
+No,none,0,None,0,0
+Yes,dance,2,Both,1,1.5
+Yes,basketball,2,Both,0,2
+No,none,0,None,1,2.5
+No,none,0,None,1,3.5
+Yes,volleyball,2,Both,1,4
+Yes,"football, soccer",2,School,0,0
+Yes,football ,1,School,0,0
+Yes,bodybuilding,1,Club,0,1
+Yes,badminton,1,School,2,5
+No,none,0,None,0,0
+Yes,"soccer, track, volleyball",4,Both,1,2.5
+Yes,wrestling,2,Both,1,3
+Yes,soccer,2,Both,0,0
+Yes,basketball,1,School,0,1.5
+No,none,0,None,0,0
+Yes,tennis,2,Club,1,5
+Yes,badminton,1,None,1,3
+Yes,"soccer, swim",2,School,2,5
+No,none,0,None,1,2.5
+No,none,0,None,1,1
+Yes,basketball,1,School,1,2.5
+Yes,tennis,1,School,1,3.5
+Yes,soccer,1,None,0,1
+No,none,0,None,0,0
+Yes,track,1,School,0,1
+Yes,soccer ,1,School,0,1.5
+Yes,"soccer, track, flag football",3,School,0,1
+Yes,wrestling,1,School,0,1.5
+Yes,"football, wrestling",2,School,0,2
+Yes,soccer,1,School,0,1
+No,none,0,None,0,0
+Yes,"football, soccer",2,School,0,2
+No,none,0,None,0,2
+No,none,0,None,1,2
+Yes,football,1,School,0,2
+No,none,0,None,0,1
+Yes,volleyball ,1,School,1,0
+No,none,0,None,2,6.5
+No,none,0,None,0,0
+Yes,"football, soccer",3,Both,0,2
+No,none,0,None,0,1
+Yes,cheer,1,School,1,2.5
+No,none,0,None,0,0
+Yes,badminton,2,Both,1,5
+No,none,0,None,1,1.5
+No,none,0,None,0,2
+Yes,basketball,2,Both,1,2
+No,none,0,None,0,0
+No,none,0,None,1,2
+Yes,soccer,2,Both,0,1.5
+No,none,0,None,0,1
+Yes,soccer,1,School,0,1.5
+Yes,softball,1,School,1,4
+Yes,football,1,School,0,1.5
+Yes,football,1,School,0,2.5
+Yes,"basketball, volleyball",3,Both,1,4.5
+Yes,soccer,1,School,0,0
+Yes,"basketball, badminton",2,School,2,5
+Yes,badminton,1,School,1,5
+Yes,softball,1,School,0,1
+No,none,0,None,0,0
+Yes,football,1,School,0,2
+Yes,softball,2,Both,2,3.5
+Yes,"football, track",2,School,1,1
+No,none,0,None,1,1
+No,none,0,None,0,1
+Yes,badminton,1,School,0,2
