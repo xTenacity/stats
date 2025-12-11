@@ -792,7 +792,7 @@ async function animateChart() {
         chart.data.datasets[0].pointRadius = 6 * scale;
         chart.data.datasets[1].pointRadius = 6 * scale;
         
-        if (showRegression && chart.data.datasets.length > 2) {
+        if (effectiveShowRegression && chart.data.datasets.length > 2) {
             chart.data.datasets[2].borderWidth = 2 * scale;
         }
         
