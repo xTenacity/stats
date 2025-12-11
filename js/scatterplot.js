@@ -804,7 +804,7 @@ async function animateChart() {
     // Reset to normal sizes
     chart.data.datasets[0].pointRadius = 6;
     chart.data.datasets[1].pointRadius = 6;
-    if (showRegression && chart.data.datasets.length > 2) {
+    if (effectiveShowRegression && chart.data.datasets.length > 2) {
         chart.data.datasets[2].borderWidth = 2;
     }
     chart.update('none');
